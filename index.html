@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090909">
+<title>هدیه‌ای برای رضوان</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+:root{--gold:#d8b66a;--gold2:#f5dfa0;--bg:#090909;--muted:#b9b2a2}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 12%,#292113 0,#11100d 35%,#070707 75%);color:#f7f1e4;font-family:Vazirmatn,Tahoma,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#e4c77c 1px,transparent 1px);background-size:47px 47px;mask-image:linear-gradient(to bottom,#000,transparent 75%)}
+.wrap{width:min(100% - 32px,620px);margin:auto;padding:34px 0 46px;position:relative}
+.top{text-align:center;color:var(--gold);font-size:11px;letter-spacing:4px;margin:6px 0 22px}
+h1{font-size:clamp(28px,8vw,46px);line-height:1.35;text-align:center;margin:0;color:var(--gold2);font-weight:700;text-shadow:0 0 30px #c79d4944}
+.sub{text-align:center;color:#c9c0ae;font-size:14px;margin:10px 0 30px}
+.panel{border:1px solid #8e713b66;background:linear-gradient(145deg,#171510ed,#0d0c0aee);border-radius:24px;padding:24px;box-shadow:0 18px 70px #0009,inset 0 1px #fff1;position:relative;overflow:hidden}
+.panel:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 20%,#e6c77c0b 48%,transparent 72%);pointer-events:none}
+.gift-area{display:grid;place-items:center;padding:22px 0 14px}
+.gift{width:142px;height:118px;position:relative;cursor:pointer;filter:drop-shadow(0 12px 22px #d5aa4a33);transition:transform .35s}
+.gift:hover{transform:translateY(-5px)}
+.boxbase{position:absolute;bottom:0;left:8px;width:126px;height:78px;background:linear-gradient(100deg,#8b672b,#e5c16a 48%,#8d692e);border-radius:5px 5px 12px 12px}
+.boxbase:after{content:"";position:absolute;left:53px;top:0;width:20px;height:100%;background:#f6dfa0}
+.lid{position:absolute;top:24px;left:0;width:142px;height:25px;border-radius:5px;background:linear-gradient(90deg,#9a7435,#f3d88e,#9b7537);z-index:2;transform-origin:20% 100%;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.lid:after{content:"";position:absolute;left:61px;top:0;width:20px;height:100%;background:#fff0bd}
+.bow{position:absolute;top:0;left:49px;width:44px;height:30px;z-index:3}
+.bow:before,.bow:after{content:"";position:absolute;width:24px;height:18px;border:7px solid #e8ca80;border-radius:50% 50% 10% 50%;top:0}
+.bow:before{left:0;transform:rotate(25deg)}.bow:after{right:0;transform:scaleX(-1) rotate(25deg)}
+.gift.open .lid{transform:translate(-9px,-31px) rotate(-17deg)}
+.gift.open{animation:pop .55s ease}
+@keyframes pop{50%{transform:scale(1.08)}}
+.tap{font-size:13px;color:var(--muted);text-align:center;margin-top:8px}
+button{font-family:inherit;border:1px solid #d6b66e;background:linear-gradient(135deg,#f1d78f,#b88b3d);color:#19140a;font-weight:700;border-radius:999px;padding:13px 22px;font-size:14px;cursor:pointer;box-shadow:0 8px 26px #c99c3b25}
+button:active{transform:scale(.98)}
+.hidden{display:none!important}
+.reveal{animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.divider{height:1px;background:linear-gradient(90deg,transparent,#b99753aa,transparent);margin:23px 0}
+.eyebrow{text-align:center;color:var(--gold);font-size:11px;letter-spacing:2px}
+.certificate{border:1px solid #b8944d;border-radius:16px;padding:22px 16px;text-align:center;background:linear-gradient(145deg,#1d1910,#0e0d0b);position:relative}
+.certificate:before{content:"✦";position:absolute;top:10px;left:14px;color:var(--gold)}
+.certificate:after{content:"✦";position:absolute;bottom:10px;right:14px;color:var(--gold)}
+.certificate h2{color:var(--gold2);font-size:24px;margin:10px 0}
+.certificate .name{font-size:31px;color:#fff;font-weight:800;margin:8px}
+.certificate p{color:#d3c7ac;font-size:13px;line-height:2;margin:8px 0}
+.message{font-size:14px;line-height:2.2;color:#e8dfcd;text-align:center}
+.signature{color:var(--gold2);font-weight:700;text-align:center;margin-top:15px}
+.footer{text-align:center;color:#807968;font-size:11px;margin:22px 0 0}
+.spark{position:fixed;width:3px;height:3px;background:#f4d98e;border-radius:50%;box-shadow:0 0 9px 2px #e6bf67;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(105vh);opacity:0}}
+@media(max-width:420px){.panel{padding:18px}.wrap{width:min(100% - 22px,620px)}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top">A LITTLE GIFT · FROM HOSSEIN</div>
+  <h1>یه سورپرایز کوچیک<br>برای رضوان</h1>
+  <p class="sub">برای رفیقی که بودنش، بخشی از خاطره‌های خوبه.</p>
+
+  <section class="panel">
+    <div class="eyebrow">YOUR SPECIAL MOMENT</div>
+    <div class="gift-area">
+      <div class="gift" id="gift" role="button" tabindex="0" aria-label="باز کردن جعبه هدیه">
+        <div class="bow"></div><div class="lid"></div><div class="boxbase"></div>
+      </div>
+      <div class="tap" id="tap">برای باز کردن هدیه، روی جعبه بزن 🎁</div>
+    </div>
+    <div style="text-align:center"><button id="openBtn">باز کردن سورپرایز</button></div>
+
+    <div id="inside" class="hidden">
+      <div class="divider"></div>
+      <div class="certificate reveal">
+        <div class="eyebrow">CERTIFICATE OF FRIENDSHIP</div>
+        <h2>مدرک افتخاری رفاقت</h2>
+        <div class="name">رضوان</div>
+        <p>با افتخار، به پاس رفاقت خوب، همراهی و ساختن لحظه‌های به‌یادماندنی<br>این عنوان تقدیم می‌شود:</p>
+        <h2 style="font-size:19px">رفیق ارزشمند و درجه‌یک</h2>
+        <p>اعتبار این مدرک: همیشگی ✦</p>
+      </div>
+      <div class="divider"></div>
+      <div class="eyebrow">A NOTE FROM HOSSEIN</div>
+      <p class="message">
+        رضوان جان،<br>
+        شاید همیشه نتونسته باشم درست و حسابی ازت تشکر کنم، برای همین خواستم این چند خط رو برات بنویسم.<br>
+        تو خیلی از رازها و حرف‌های منو می‌دونی؛ وقت‌هایی که نیاز داشتم، کنارم بودی، کمکم کردی و با حوصله به حرف‌هام گوش دادی. شاید بعضی از اون لحظه‌ها برای تو ساده بوده باشن، ولی برای من واقعاً ارزش داشتن.<br>
+        ممنونم که بدون قضاوت شنیدی، همراهی کردی و باعث شدی بعضی روزهای سخت آسون‌تر بگذرن.<br>
+        این هدیه کوچیکه، اما قدردانی من از رفاقتت واقعیه. امیدوارم همیشه دلت آروم، لبت خندون و مسیرت پر از اتفاق‌های خوب باشه.<br>
+        خوشحالم که رفیقی مثل تو دارم.
+      </p>
+      <div class="signature">از طرف رفیقت، حسین ❤️</div>
+      <div class="divider"></div>
+      <p class="message" style="color:var(--gold2);font-weight:600">رفاقتت مبارک، رضوان! 🥂</p>
+    </div>
+  </section>
+  <div class="footer">Made with care · 2026</div>
+</main>
+<script>
+const gift=document.getElementById('gift'), inside=document.getElementById('inside'), btn=document.getElementById('openBtn'), tap=document.getElementById('tap');
+let opened=false;
+function openGift(){
+ if(opened)return; opened=true; gift.classList.add('open'); tap.textContent='سورپرایزت آماده‌ست ✨';
+ btn.classList.add('hidden');
+ setTimeout(()=>{inside.classList.remove('hidden');inside.classList.add('reveal');inside.scrollIntoView({behavior:'smooth',block:'start'});confetti();},650);
+}
+gift.addEventListener('click',openGift);gift.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift();}});
+btn.addEventListener('click',openGift);
+function confetti(){for(let i=0;i<34;i++){const s=document.createElement('i');s.className='spark';s.style.left=Math.random()*100+'vw';s.style.top='-8px';s.style.animationDuration=(3+Math.random()*3)+'s';s.style.opacity=.4+Math.random()*.6;document.body.appendChild(s);setTimeout(()=>s.remove(),6500);}}
+</script>
+</body>
+</html>
